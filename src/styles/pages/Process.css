@@ -1,0 +1,123 @@
+/* src/styles/pages/Process.css */
+.process-hero {
+  background: linear-gradient(135deg, #f9f7fe 0%, #e3eeff 100%);
+  padding: 6rem 0;
+  text-align: center;
+}
+
+.process-hero h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  color: #2d3748;
+}
+
+.hero-subtitle {
+  font-size: 1.2rem;
+  color: #4a5568;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.process-steps-detailed {
+  padding: 5rem 0;
+  background-color: #fff;
+}
+
+.process-step {
+  display: flex;
+  align-items: center;
+  margin-bottom: 4rem;
+  gap: 4rem;
+}
+
+.process-step.reverse {
+  flex-direction: row-reverse;
+}
+
+.step-content {
+  flex: 1;
+}
+
+.step-number {
+  width: 60px;
+  height: 60px;
+  background: #4e89e8;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+}
+
+.step-content h2 {
+  text-align: left;
+  margin-bottom: 1rem;
+  color: #2d3748;
+}
+
+.step-content p {
+  color: #4a5568;
+  line-height: 1.8;
+  font-size: 1.1rem;
+}
+
+.step-image {
+  flex: 1;
+}
+
+.step-image img {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.process-faq {
+  padding: 5rem 0;
+  background-color: #f8fafc;
+}
+
+.process-faq h2 {
+  margin-bottom: 3rem;
+}
+
+.faq-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.faq-item {
+  background: white;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.faq-item h3 {
+  margin-bottom: 1rem;
+  color: #2d3748;
+}
+
+.faq-item p {
+  color: #4a5568;
+  line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+  .process-step,
+  .process-step.reverse {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .step-content h2 {
+    text-align: center;
+  }
+  
+  .step-number {
+    margin: 0 auto 1.5rem;
+  }
+}

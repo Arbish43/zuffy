@@ -1,0 +1,39 @@
+/* src/components/SearchBar.css */
+.search-bar {
+  margin: 2rem 0;
+}
+
+.search-bar form {
+  display: flex;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.search-bar input {
+  flex: 1;
+  padding: 0.8rem 1.5rem;
+  border: 2px solid #e2e8f0;
+  border-radius: 50px 0 0 50px;
+  font-size: 1rem;
+  outline: none;
+}
+
+.search-bar input:focus {
+  border-color: #4e89e8;
+}
+
+.search-bar button {
+  border-radius: 0 50px 50px 0;
+}
+
+@media (max-width: 600px) {
+  .search-bar form {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .search-bar input,
+  .search-bar button {
+    border-radius: 50px;
+  }
+}
